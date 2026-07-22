@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "145967058970",
+    "project_id": "kasuwa-ne",
+    "storage_bucket": "kasuwa-ne.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:145967058970:android:8677160e48b01b8e7b81a3",
+        "android_client_info": {
+          "package_name": "com.nexis.kasuwa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuOe234pgyO-GX1IwOQccQ3kfegzbrf4g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
